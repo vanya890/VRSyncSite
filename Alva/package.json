@@ -17,12 +17,12 @@
     "node": ">=13.2.0"
   },
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.0",
     "fs": "^0.0.1-security",
     "https": "^1.0.0",
-    "ip": "^1.1.5",
+    "ip": "^2.0.1",
     "localtunnel": "^2.0.2",
-    "socket.io": "^4.5.4",
+    "socket.io": "^4.8.4",
     "three": "^0.182.0"
   }
 }
